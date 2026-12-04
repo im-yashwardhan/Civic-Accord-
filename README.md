@@ -1,4 +1,4 @@
-# Civic Accord — Team Omniverse
+# Civic Accord — By Team Omniverse
 
 **Transparent Systems. Stronger Communities.**
 
